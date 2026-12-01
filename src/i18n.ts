@@ -126,7 +126,7 @@ export const COPY: Record<Lang, CopyPack> = {
       langBtn: 'EN',
     },
     hero: {
-      badge: 'v1.3.13 现已发布 · Kotlin + Compose + Media3',
+      badge: 'v1.3.16 现已发布 · Kotlin + Compose + Media3',
       titleLine1: '为遥控器而生，',
       titleLine2: '客厅大屏，随心开看。',
       subtitle:
@@ -361,7 +361,7 @@ export const COPY: Record<Lang, CopyPack> = {
       langBtn: '中',
     },
     hero: {
-      badge: 'v1.3.13 Available Now · Kotlin + Compose + Media3',
+      badge: 'v1.3.16 Available Now · Kotlin + Compose + Media3',
       titleLine1: 'Built for the Remote.',
       titleLine2: 'Big-Screen Cinema, Zero Clutter.',
       subtitle:
